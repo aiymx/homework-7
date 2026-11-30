@@ -1,3 +1,11 @@
 p {color:black;}
+
 .note {color:blue;}
+
 #hint {color:green;}
+
+.box {
+    color: pink;
+    font-family: Arial, sans-serif;
+    border: 2px solid #000;
+}
